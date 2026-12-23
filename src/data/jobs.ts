@@ -1,0 +1,51 @@
+
+export const companies = [
+  { id: 1, name: "TechNova Solutions", location: "Bangalore", industry: "IT Services", employees: "500-1000" },
+  { id: 2, name: "PixelCraft Studio", location: "Pune", industry: "Design", employees: "50-100" },
+  { id: 3, name: "DataSphere Analytics", location: "Mumbai", industry: "Analytics", employees: "100-500" },
+  { id: 4, name: "CloudBridge Systems", location: "Hyderabad", industry: "Cloud Computing", employees: "500-1000" },
+  { id: 5, name: "FinEdge Technologies", location: "Nagpur", industry: "FinTech", employees: "100-500" },
+  { id: 6, name: "NextWave Digital", location: "Delhi", industry: "Digital Marketing", employees: "50-100" },
+  { id: 7, name: "InnovateX Labs", location: "Chennai", industry: "AI & ML", employees: "100-500" },
+  { id: 8, name: "GreenByte Software", location: "Pune", industry: "Software", employees: "100-500" },
+  { id: 9, name: "PeopleFirst HR", location: "Mumbai", industry: "Human Resources", employees: "50-100" },
+  { id: 10, name: "WebOrbit Technologies", location: "Remote", industry: "Web Development", employees: "10-50" },
+];
+
+export const jobs = [
+  { id: 1, title: "Frontend Developer", company: "TechNova Solutions", location: "Bangalore", type: "Full Time", salary: "₹6-10 LPA", category: "Technology", experience: "1-3 years", posted: "2 days ago", description: "Build responsive web applications using React, Next.js and TypeScript." },
+  { id: 2, title: "UI/UX Designer", company: "PixelCraft Studio", location: "Pune", type: "Full Time", salary: "₹5-8 LPA", category: "Design", experience: "1-2 years", posted: "1 day ago", description: "Design user-friendly interfaces, wireframes and prototypes." },
+  { id: 3, title: "Data Analyst", company: "DataSphere Analytics", location: "Mumbai", type: "Full Time", salary: "₹5-9 LPA", category: "Analytics", experience: "0-2 years", posted: "3 days ago", description: "Analyze datasets, build dashboards and communicate business insights." },
+  { id: 4, title: "Python Developer", company: "CloudBridge Systems", location: "Hyderabad", type: "Remote", salary: "₹7-12 LPA", category: "Technology", experience: "1-3 years", posted: "Today", description: "Develop backend services and APIs using Python and FastAPI." },
+  { id: 5, title: "Digital Marketing Executive", company: "NextWave Digital", location: "Delhi", type: "Full Time", salary: "₹3-6 LPA", category: "Marketing", experience: "Fresher-2 years", posted: "4 days ago", description: "Manage digital campaigns, SEO and social media marketing." },
+  { id: 6, title: "HR Executive", company: "PeopleFirst HR", location: "Mumbai", type: "Full Time", salary: "₹3-5 LPA", category: "HR", experience: "0-2 years", posted: "2 days ago", description: "Support recruitment, onboarding and employee coordination." },
+  { id: 7, title: "Machine Learning Engineer", company: "InnovateX Labs", location: "Bangalore", type: "Full Time", salary: "₹8-14 LPA", category: "Technology", experience: "1-3 years", posted: "Today", description: "Develop and evaluate machine learning models and AI applications." },
+  { id: 8, title: "React Developer", company: "GreenByte Software", location: "Pune", type: "Hybrid", salary: "₹5-9 LPA", category: "Technology", experience: "1-2 years", posted: "5 days ago", description: "Create interactive frontend applications using React." },
+  { id: 9, title: "Backend Developer", company: "WebOrbit Technologies", location: "Remote", type: "Remote", salary: "₹6-11 LPA", category: "Technology", experience: "2-4 years", posted: "1 day ago", description: "Build scalable backend systems and REST APIs." },
+  { id: 10, title: "Business Analyst", company: "FinEdge Technologies", location: "Nagpur", type: "Full Time", salary: "₹4-7 LPA", category: "Analytics", experience: "0-2 years", posted: "3 days ago", description: "Analyze business requirements and prepare reports." },
+  { id: 11, title: "Graphic Designer", company: "PixelCraft Studio", location: "Pune", type: "Part Time", salary: "₹2-4 LPA", category: "Design", experience: "Fresher-2 years", posted: "6 days ago", description: "Create graphics, brand assets and marketing visuals." },
+  { id: 12, title: "Cloud Engineer", company: "CloudBridge Systems", location: "Hyderabad", type: "Full Time", salary: "₹8-13 LPA", category: "Technology", experience: "2-4 years", posted: "Today", description: "Manage cloud infrastructure, deployments and monitoring." },
+  { id: 13, title: "SEO Specialist", company: "NextWave Digital", location: "Delhi", type: "Remote", salary: "₹3-6 LPA", category: "Marketing", experience: "1-2 years", posted: "2 days ago", description: "Improve website rankings through SEO research and optimization." },
+  { id: 14, title: "Talent Acquisition Associate", company: "PeopleFirst HR", location: "Mumbai", type: "Full Time", salary: "₹3-5 LPA", category: "HR", experience: "Fresher-2 years", posted: "4 days ago", description: "Coordinate candidate sourcing, screening and interviews." },
+  { id: 15, title: "AI Research Intern", company: "InnovateX Labs", location: "Bangalore", type: "Internship", salary: "₹15K-25K/month", category: "Technology", experience: "Student / Fresher", posted: "Today", description: "Assist with AI research, experiments and model evaluation." },
+  { id: 16, title: "Product Designer", company: "TechNova Solutions", location: "Bangalore", type: "Hybrid", salary: "₹7-11 LPA", category: "Design", experience: "2-4 years", posted: "5 days ago", description: "Design digital products and improve user experiences." },
+  { id: 17, title: "Data Science Intern", company: "DataSphere Analytics", location: "Mumbai", type: "Internship", salary: "₹12K-20K/month", category: "Analytics", experience: "Student / Fresher", posted: "1 day ago", description: "Work with Python, data visualization and predictive models." },
+  { id: 18, title: "Node.js Developer", company: "WebOrbit Technologies", location: "Remote", type: "Remote", salary: "₹6-10 LPA", category: "Technology", experience: "1-3 years", posted: "3 days ago", description: "Develop server-side applications using Node.js." },
+  { id: 19, title: "Financial Analyst", company: "FinEdge Technologies", location: "Nagpur", type: "Full Time", salary: "₹4-8 LPA", category: "Analytics", experience: "1-3 years", posted: "2 days ago", description: "Prepare financial reports, forecasts and business analysis." },
+  { id: 20, title: "Content Marketing Intern", company: "NextWave Digital", location: "Delhi", type: "Internship", salary: "₹10K-15K/month", category: "Marketing", experience: "Student / Fresher", posted: "Today", description: "Create blog content, social media posts and marketing material." },
+];
+
+export const candidates = [
+  { id: 1, name: "Aarav Sharma", role: "Frontend Developer", location: "Pune", experience: "2 years", skills: ["React", "Next.js", "TypeScript"], status: "Available" },
+  { id: 2, name: "Priya Verma", role: "UI/UX Designer", location: "Mumbai", experience: "3 years", skills: ["Figma", "UI Design", "Prototyping"], status: "Available" },
+  { id: 3, name: "Rohan Patil", role: "Python Developer", location: "Nagpur", experience: "1 year", skills: ["Python", "Django", "SQL"], status: "Interviewing" },
+  { id: 4, name: "Ananya Gupta", role: "Data Analyst", location: "Bangalore", experience: "2 years", skills: ["Python", "Excel", "Power BI"], status: "Available" },
+  { id: 5, name: "Ishaan Deshmukh", role: "ML Engineer", location: "Hyderabad", experience: "3 years", skills: ["Python", "PyTorch", "ML"], status: "Available" },
+  { id: 6, name: "Sneha Kulkarni", role: "Graphic Designer", location: "Pune", experience: "1 year", skills: ["Photoshop", "Illustrator", "Figma"], status: "Shortlisted" },
+  { id: 7, name: "Kabir Mehta", role: "Backend Developer", location: "Delhi", experience: "4 years", skills: ["Node.js", "PostgreSQL", "API"], status: "Available" },
+  { id: 8, name: "Meera Joshi", role: "HR Executive", location: "Mumbai", experience: "2 years", skills: ["Recruitment", "Communication", "HR"], status: "Interviewing" },
+  { id: 9, name: "Aditya Rao", role: "Cloud Engineer", location: "Bangalore", experience: "3 years", skills: ["AWS", "Docker", "Linux"], status: "Available" },
+  { id: 10, name: "Diya Nair", role: "Digital Marketer", location: "Chennai", experience: "1 year", skills: ["SEO", "Content", "Analytics"], status: "Available" },
+  { id: 11, name: "Vivaan Shah", role: "Business Analyst", location: "Ahmedabad", experience: "2 years", skills: ["Excel", "SQL", "Power BI"], status: "Shortlisted" },
+  { id: 12, name: "Sara Khan", role: "React Developer", location: "Remote", experience: "Fresher", skills: ["React", "JavaScript", "CSS"], status: "Available" },
+];
